@@ -1,0 +1,19 @@
+schedule: "0 */6 * * *"
+state_path: /path/to/terraform.tfstate
+provider: aws
+aws_region: us-east-1
+aws_profile: default
+report_dir: ./reports
+report_formats:
+  - json
+  - cli
+detect_extra: false
+fail_on_drift: true
+concurrency: 10
+ignore_attributes:
+  aws_instance:
+    - arn
+    - cpu_core_count
+severity:
+  instance_type: critical
+  cidr_block: critical

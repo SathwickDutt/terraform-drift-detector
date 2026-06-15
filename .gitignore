@@ -1,0 +1,27 @@
+# Binaries
+/bin/
+/dist/
+/drift-detector
+*.exe
+
+# Test artifacts
+coverage.out
+coverage.html
+*.test
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports
+/reports/
+*.report.json
+
+# Env
+.env
+.env.*
